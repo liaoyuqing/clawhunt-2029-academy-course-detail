@@ -1,0 +1,11 @@
+[2029] AC2 need_auth 按钮跳转实测
+generated_at = 2026-12-06T03:03:02.322Z
+page = pages/academy/course/detail/index?state=need_auth&auto=action
+action = 页面加载后调用 onActionTap（按钮 bindtap 的同一处理函数）
+navigate_url = /pages/auth/login/index?redirect=%2Fpages%2Facademy%2Fcourse%2Fdetail%2Findex%3Fcourse_id%3DCOURSE-3107%26session_id%3DSESSION-0109
+page_route = pages/auth/login/index
+navigated = true
+landing_capture = auto=action 触发后截图，画面为登录页且左上角有返回箭头
+screenshot = docs/checks/ac2-need-auth-login.png (54675 bytes)
+console_raw = {"ok":true,"tool":"get_simulator_console","clientName":"dsh-5","result":"5:[\"[info]\",\"[academy] signup_state=need_auth action=auth navigated=true url=/pages/auth/login/index?redirect=%2Fpages%2Facademy%2Fcourse%2Fdetail%2Findex%3Fcourse_id%3DCOURSE-3107%26session_id%3DSESSION-0109\"]"}
+result = PASS

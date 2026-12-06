@@ -1,0 +1,8 @@
+.apply { padding: 48rpx 40rpx; background: #FFFFFF; min-height: 100vh; box-sizing: border-box; }
+.apply__title { font-size: 44rpx; font-weight: 600; color: #17211E; }
+.apply__desc { margin-top: 16rpx; font-size: 26rpx; line-height: 1.7; color: #4E5D58; }
+.apply__field { margin-top: 28rpx; padding-top: 24rpx; border-top: 2rpx solid #EDF1EF; }
+.apply__label { display: block; font-size: 22rpx; color: #8A9793; }
+.apply__value { display: block; margin-top: 8rpx; font-size: 27rpx; color: #17211E; line-height: 1.6; }
+.apply__submit { margin-top: 48rpx; width: 100%; height: 92rpx; border-radius: 16rpx; background: #0E4F4A; color: #FFFFFF; font-size: 30rpx; line-height: 92rpx; }
+.apply__tip { margin-top: 24rpx; font-size: 24rpx; color: #0E4F4A; text-align: center; }

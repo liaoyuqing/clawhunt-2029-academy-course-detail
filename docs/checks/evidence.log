@@ -1,0 +1,40 @@
+[2029] 交付证据统一核验
+generated_at = 2026-12-06T03:18:01.375Z
+checks.total = 33
+checks.passed = 33
+checks.failed = 0
+result = PASS
+
+PASS AC1/shots/can_signup | {"width":441,"height":951,"bytes":95502}
+PASS AC1/shots/need_auth | {"width":441,"height":951,"bytes":95477}
+PASS AC1/shots/need_member | {"width":441,"height":951,"bytes":94113}
+PASS AC1/shots/no_entitlement | {"width":440,"height":951,"bytes":114172}
+PASS AC1/shots/application | {"width":441,"height":951,"bytes":98038}
+PASS AC1/shots/waitlist_available | {"width":441,"height":951,"bytes":95842}
+PASS AC1/shots/sold_out | {"width":441,"height":951,"bytes":94017}
+PASS AC1/shots/waitlist_full | {"width":441,"height":951,"bytes":94618}
+PASS AC1/shots/not_started | {"width":441,"height":951,"bytes":93650}
+PASS AC1/shots/ended | {"width":441,"height":951,"bytes":93921}
+PASS AC1/shots/pending_review | {"width":441,"height":951,"bytes":94816}
+PASS AC1/shots/enrolled | {"width":441,"height":951,"bytes":94573}
+PASS AC1/ledger/failed | checks.failed=0
+PASS AC1/ledger/states | signup_states=12
+PASS AC1/action_map/12 | actions=12
+PASS AC2/screenshot | {"width":441,"height":951,"bytes":54675}
+PASS AC2/route | page_route=pages/auth/login/index
+PASS AC2/result | result=PASS
+PASS AC3/shots/ac3-instructor-with-company | {"width":440,"height":951,"bytes":116926}
+PASS AC3/shots/ac3-instructor-no-company | {"width":440,"height":951,"bytes":117240}
+PASS AC3/template_guard | company block guarded by instructor.hasCompany
+PASS AC4/viewport | {"width":320,"height":568,"bytes":37014}
+PASS AC4/result | result=PASS
+PASS AC4/separated | gap=12.98
+PASS typecheck/exit | exit_code=0
+PASS test/exit | exit_code=0
+PASS capture/fail | shots=2 ok=2 fail=0
+PASS hygiene/token_prefix | 
+PASS hygiene/auth_header | 
+PASS hygiene/loopback_host | 
+PASS hygiene/loopback_ip | 
+PASS hygiene/private_key | 
+PASS hygiene/long_hex | 

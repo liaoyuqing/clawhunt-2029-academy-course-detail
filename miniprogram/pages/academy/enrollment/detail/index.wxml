@@ -1,0 +1,7 @@
+<view class="enroll">
+  <view class="enroll__status">{{status}}</view>
+  <view class="enroll__title">客户成功实战工作坊：从服务动作到续约结果</view>
+  <view class="enroll__row"><text class="enroll__label">课期</text><text>2027-01-09 周六 14:00-17:00</text></view>
+  <view class="enroll__row"><text class="enroll__label">场地</text><text>A 座 3F 创新厅</text></view>
+  <view class="enroll__row"><text class="enroll__label">凭证</text><text>签到二维码将在开课前 24 小时生成</text></view>
+</view>

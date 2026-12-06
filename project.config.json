@@ -1,0 +1,128 @@
+{
+  "appid": "wxe31bc806057b0c24",
+  "projectname": "clawhunt-2029-academy-course-detail",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "miniprogram/",
+  "srcMiniprogramRoot": "miniprogram/",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "packNpmManually": true,
+    "packNpmRelationList": [
+      {
+        "packageJsonPath": "./package.json",
+        "miniprogramNpmDistDir": "./miniprogram/"
+      }
+    ],
+    "useCompilerPlugins": [
+      "typescript"
+    ],
+    "ignoreUploadUnusedFiles": true,
+    "compileWorklet": false,
+    "uglifyFileName": false,
+    "uploadWithSourceMap": true,
+    "minifyWXSS": true,
+    "minifyWXML": true,
+    "localPlugins": false,
+    "disableUseStrict": false,
+    "condition": false,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
+  },
+  "condition": {
+    "miniprogram": {
+      "list": [
+        {
+          "name": "01-can_signup",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=can_signup",
+          "scene": null
+        },
+        {
+          "name": "02-need_auth",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=need_auth",
+          "scene": null
+        },
+        {
+          "name": "03-need_member",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=need_member",
+          "scene": null
+        },
+        {
+          "name": "04-no_entitlement",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=no_entitlement",
+          "scene": null
+        },
+        {
+          "name": "05-application",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=application",
+          "scene": null
+        },
+        {
+          "name": "06-waitlist_available",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=waitlist_available",
+          "scene": null
+        },
+        {
+          "name": "07-sold_out",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=sold_out",
+          "scene": null
+        },
+        {
+          "name": "08-waitlist_full",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=waitlist_full",
+          "scene": null
+        },
+        {
+          "name": "09-not_started",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=not_started",
+          "scene": null
+        },
+        {
+          "name": "10-ended",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=ended",
+          "scene": null
+        },
+        {
+          "name": "11-pending_review",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=pending_review",
+          "scene": null
+        },
+        {
+          "name": "12-enrolled",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=enrolled",
+          "scene": null
+        },
+        {
+          "name": "13-no-company",
+          "pathName": "pages/academy/course/detail/index",
+          "query": "state=can_signup&instructor=no-company",
+          "scene": null
+        }
+      ]
+    }
+  },
+  "simulatorPluginLibVersion": {},
+  "packOptions": {
+    "ignore": [],
+    "include": []
+  },
+  "editorSetting": {}
+}

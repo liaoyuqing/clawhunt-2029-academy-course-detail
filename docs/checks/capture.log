@@ -1,0 +1,8 @@
+project_import ok=true {"ok":true,"tool":"project_import","clientName":"dsh-5","result":{"success":true,"alreadyImported":true,"projectPath":"E:\\AI接单\\Clawhunt\\delivery\\work\\2029\\repo","projectName":"clawhunt-2029-academy-course-detail"}}
+open_project_window ok=true {"ok":true,"tool":"open_project_window","clientName":"dsh-5","result":{"success":true,"type":"reuse","winId":"s1"}}
+warmup compile ok=true
+SHOT_OK   05-application bytes=98038 size=441x951 attempts=1 query=state=application note=申请加入训练营 / 可点
+SHOT_OK   06-waitlist_available bytes=95842 size=441x951 attempts=1 query=state=waitlist_available note=加入候补 / 可点
+console errors {"ok":true,"tool":"get_simulator_console","clientName":"dsh-5","result":""}
+
+shots=2 ok=2 fail=0

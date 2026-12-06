@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>2029 Academy Detail · iPhone SE 320x568</title>
+<style>
+html, body { margin: 0; padding: 0; background: #F5F6F4; }
+body { width: 320px; }
+img { max-width: 100%; }
+button { border: none; font-family: inherit; }
+p { margin: 0; }
+body {
+  --ink: #17211E;
+  --ink-2: #4E5D58;
+  --muted: #8A9793;
+  --line: #E4E9E6;
+  --paper: #FFFFFF;
+  --canvas: #F5F6F4;
+  --brand: #0E4F4A;
+  --brand-2: #1C6B62;
+  --sand: #F3E7D3;
+  --warn: #A6611C;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif;
+  font-size: 11.947px;
+  line-height: 1.55;
+}
+
+button {
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  line-height: normal;
+  font-size: inherit;
+}
+
+button::after {
+  border: none;
+}
+
+.t-tag {
+  margin-right: 5.12px;
+}
+
+.page {
+  padding-bottom: calc(81.067px + env(safe-area-inset-bottom));
+}
+
+/* 封面 */
+.hero {
+  position: relative;
+  height: 183.467px;
+  overflow: hidden;
+  background: #0E4F4A;
+}
+
+.hero__cover {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hero__shade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, rgba(10, 32, 29, 0.08) 0%, rgba(10, 32, 29, 0.72) 100%);
+}
+
+.hero__body {
+  position: absolute;
+  left: 13.653px;
+  right: 13.653px;
+  bottom: 13.653px;
+  color: #FFFFFF;
+}
+
+.hero__cat {
+  display: inline-block;
+  padding: 1.707px 6.827px;
+  border-radius: 426.24px;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 9.387px;
+  letter-spacing: 0.853px;
+}
+
+.hero__title {
+  margin: 5.973px 0 6.827px;
+  font-size: 17.92px;
+  line-height: 1.32;
+  font-weight: 600;
+}
+
+.hero__tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* 通用区块 */
+.section {
+  margin: 10.24px 10.24px 0;
+  padding: 13.653px;
+  background: var(--paper);
+  border-radius: 10.24px;
+  box-shadow: 0 1.707px 8.533px rgba(23, 33, 30, 0.04);
+}
+
+.section__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 10.24px;
+}
+
+.section__title {
+  font-size: 13.653px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.section__sub {
+  font-size: 9.387px;
+  color: var(--muted);
+}
+
+/* 课期 */
+.session {
+  display: flex;
+  align-items: flex-start;
+  padding: 10.24px;
+  margin-bottom: 7.68px;
+  border: 0.853px solid var(--line);
+  border-radius: 7.68px;
+  background: #FBFCFB;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.session:last-child {
+  margin-bottom: 0;
+}
+
+.session.is-selected {
+  border-color: var(--brand);
+  background: #F2F8F6;
+}
+
+.session.is-full {
+  background: #FAF8F4;
+}
+
+.session__radio {
+  flex: none;
+  width: 14.507px;
+  height: 14.507px;
+  margin: 2.56px 8.533px 0 0;
+  border: 0.853px solid #C7D0CD;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.session.is-selected .session__radio {
+  border-color: var(--brand);
+}
+
+.session__dot {
+  width: 7.68px;
+  height: 7.68px;
+  border-radius: 50%;
+  background: var(--brand);
+}
+
+.session__main {
+  flex: 1;
+  min-width: 0;
+}
+
+.session__time {
+  font-size: 11.947px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.session__venue {
+  margin-top: 2.56px;
+  font-size: 10.24px;
+  color: var(--ink-2);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.session__meta {
+  display: flex;
+  align-items: center;
+  margin-top: 4.267px;
+  font-size: 9.387px;
+  color: var(--brand);
+}
+
+.session__remain.is-warn {
+  color: var(--warn);
+}
+
+.session__wait {
+  margin-left: 8.533px;
+  color: var(--muted);
+}
+
+.session__badge {
+  flex: none;
+  margin-left: 5.12px;
+  padding: 0.853px 5.12px;
+  border-radius: 3.413px;
+  background: #F5E9DA;
+  color: var(--warn);
+  font-size: 8.533px;
+}
+
+/* 富文本 */
+.intro {
+  display: block;
+}
+
+/* 大纲 */
+.outline {
+  border-top: 0.853px solid var(--line);
+}
+
+.outline:first-of-type {
+  border-top: none;
+}
+
+.outline__head {
+  display: flex;
+  align-items: center;
+  padding: 10.24px 0;
+}
+
+.outline__index {
+  flex: none;
+  width: 18.773px;
+  height: 18.773px;
+  margin-right: 7.68px;
+  border-radius: 5.12px;
+  background: #EAF2EF;
+  color: var(--brand);
+  font-size: 9.387px;
+  font-weight: 600;
+  text-align: center;
+  line-height: 18.773px;
+}
+
+.outline__head-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.outline__title {
+  display: block;
+  font-size: 11.947px;
+  color: var(--ink);
+}
+
+.outline__sum {
+  display: block;
+  margin-top: 1.707px;
+  font-size: 9.387px;
+  color: var(--muted);
+}
+
+.outline__chevron {
+  flex: none;
+  margin-left: 5.12px;
+  color: var(--muted);
+  font-size: 13.653px;
+  transform: rotate(-90deg);
+  transition: transform 0.2s ease;
+}
+
+.outline__chevron.is-open {
+  transform: rotate(0deg);
+}
+
+.outline__body {
+  padding: 0 0 5.12px 26.453px;
+}
+
+.lesson {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5.973px 0;
+  border-bottom: 0.853px dashed #EDF1EF;
+}
+
+.lesson:last-child {
+  border-bottom: none;
+}
+
+.lesson__title {
+  flex: 1;
+  font-size: 11.093px;
+  color: var(--ink-2);
+}
+
+.lesson__dur {
+  flex: none;
+  margin-left: 6.827px;
+  font-size: 9.387px;
+  color: var(--muted);
+}
+
+/* 学习收获 */
+.outcome {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 7.68px;
+}
+
+.outcome:last-child {
+  margin-bottom: 0;
+}
+
+.outcome__dot {
+  flex: none;
+  width: 5.12px;
+  height: 5.12px;
+  margin: 5.973px 7.68px 0 1.707px;
+  border-radius: 50%;
+  background: var(--brand);
+}
+
+.outcome__text {
+  flex: 1;
+  font-size: 11.093px;
+  color: var(--ink-2);
+  line-height: 1.65;
+}
+
+/* 讲师 */
+.instructor__top {
+  display: flex;
+  align-items: center;
+}
+
+.instructor__avatar {
+  flex: none;
+  width: 44.373px;
+  height: 44.373px;
+  margin-right: 9.387px;
+  border-radius: 50%;
+  background: #E6EFEC;
+}
+
+.instructor__id {
+  flex: 1;
+  min-width: 0;
+}
+
+.instructor__name {
+  display: block;
+  font-size: 12.8px;
+  font-weight: 600;
+}
+
+.instructor__title {
+  display: block;
+  margin-top: 1.707px;
+  font-size: 9.387px;
+  color: var(--muted);
+}
+
+.instructor__bio {
+  margin-top: 8.533px;
+  font-size: 11.093px;
+  line-height: 1.7;
+  color: var(--ink-2);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.instructor__bio.is-open {
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+}
+
+.instructor__toggle {
+  display: inline-block;
+  margin-top: 4.267px;
+  font-size: 10.24px;
+  color: var(--brand);
+}
+
+.company {
+  margin-top: 10.24px;
+  padding: 9.387px;
+  border-radius: 6.827px;
+  background: #F7F2E9;
+}
+
+.company__head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.company__name {
+  font-size: 11.093px;
+  font-weight: 600;
+  color: #6B4E24;
+}
+
+.company__industry {
+  margin-left: 5.973px;
+  padding: 0.853px 5.12px;
+  border-radius: 2.56px;
+  background: #EFE2CC;
+  color: #6B4E24;
+  font-size: 8.533px;
+}
+
+.company__caps {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 5.973px;
+}
+
+.company__cap {
+  margin: 0 5.12px 3.413px 0;
+  padding: 1.707px 5.973px;
+  border-radius: 426.24px;
+  background: #FFFFFF;
+  color: #7A5C30;
+  font-size: 8.533px;
+}
+
+/* 评价 */
+.rating {
+  display: flex;
+  align-items: baseline;
+  padding-bottom: 10.24px;
+  border-bottom: 0.853px solid var(--line);
+}
+
+.rating__avg {
+  font-size: 23.04px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1;
+}
+
+.rating__max {
+  margin-left: 2.56px;
+  font-size: 9.387px;
+  color: var(--muted);
+}
+
+.rating__stars {
+  margin-left: 7.68px;
+  color: #C9963F;
+  font-size: 11.093px;
+  letter-spacing: 1.707px;
+}
+
+.review {
+  padding: 10.24px 0 3.413px;
+  border-bottom: 0.853px solid #F0F3F1;
+}
+
+.review:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.review__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.review__name {
+  font-size: 10.24px;
+  color: var(--ink-2);
+}
+
+.review__score {
+  font-size: 9.387px;
+  color: #C9963F;
+}
+
+.review__text {
+  margin-top: 4.267px;
+  font-size: 11.093px;
+  line-height: 1.7;
+  color: var(--ink);
+}
+
+.review__reply {
+  margin-top: 5.973px;
+  padding: 6.827px 7.68px;
+  border-left: 1.707px solid #BFD6CF;
+  border-radius: 0 5.12px 5.12px 0;
+  background: #F4F8F6;
+}
+
+.review__reply-label {
+  display: block;
+  font-size: 8.533px;
+  color: var(--brand);
+  margin-bottom: 1.707px;
+}
+
+.review__reply-text {
+  font-size: 10.24px;
+  line-height: 1.65;
+  color: var(--ink-2);
+}
+
+.page__foot {
+  margin: 13.653px 10.24px 0;
+  padding: 3.413px 0;
+  text-align: center;
+  font-size: 9.387px;
+  color: var(--muted);
+}
+
+/* 底部操作栏 */
+.actionbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  padding: 5.973px 11.947px calc(6.827px + env(safe-area-inset-bottom));
+  background: rgba(255, 255, 255, 0.97);
+  border-top: 0.853px solid var(--line);
+  box-shadow: 0 -2.56px 10.24px rgba(23, 33, 30, 0.06);
+}
+
+.actionbar__hint {
+  margin-bottom: 4.267px;
+  font-size: 8.96px;
+  line-height: 1.45;
+  color: var(--muted);
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.actionbar__btn {
+  width: 100%;
+  height: 36.693px;
+  border-radius: 6.827px;
+  text-align: center;
+  line-height: 36.693px;
+  font-size: 12.8px;
+  font-weight: 600;
+}
+
+.actionbar__btn.is-enabled {
+  background: var(--brand);
+  color: #FFFFFF;
+}
+
+.actionbar__btn.is-enabled:active {
+  background: var(--brand-2);
+}
+
+.actionbar__btn.is-disabled {
+  background: #E7EBE9;
+  color: #95A19D;
+}
+
+</style>
+</head>
+<body>
+<div class="page"><div class="hero"><img class="hero__cover" src="data:image/png;base64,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" alt=""><div class="hero__shade"></div><div class="hero__body"><div class="hero__cat">产业运营</div><div class="hero__title" id="course-title">客户成功实战工作坊：从服务动作到续约结果</div><div class="hero__tags"><span style="display:inline-flex;align-items:center;padding:4rpx 14rpx;border-radius:6rpx;background:rgba(234,242,239,0.92);color:#0E4F4A;font-size:20rpx;margin:0 12rpx 8rpx 0">会员专享</span><span style="display:inline-flex;align-items:center;padding:4rpx 14rpx;border-radius:6rpx;background:rgba(234,242,239,0.92);color:#0E4F4A;font-size:20rpx;margin:0 12rpx 8rpx 0">含课件</span><span style="display:inline-flex;align-items:center;padding:4rpx 14rpx;border-radius:6rpx;background:rgba(234,242,239,0.92);color:#0E4F4A;font-size:20rpx;margin:0 12rpx 8rpx 0">可回放</span></div></div></div><div class="section" id="session-section"><div class="section__head"><span class="section__title">选择课期</span><span class="section__sub">共 3 个未结束课期</span></div><div class="session is-selected " id="session-SESSION-0109" data-id="SESSION-0109"><div class="session__radio"><div class="session__dot"></div></div><div class="session__main"><div class="session__time">2027-01-09 周六 14:00-17:00</div><div class="session__venue">A 座 3F 创新厅</div><div class="session__meta"><span class="session__remain ">剩余 6 个名额</span><span class="session__wait">暂无候补</span></div></div></div><div class="session  is-full" id="session-SESSION-0116" data-id="SESSION-0116"><div class="session__radio"></div><div class="session__main"><div class="session__time">2027-01-16 周六 09:30-12:30</div><div class="session__venue">B 座 2F 路演厅</div><div class="session__meta"><span class="session__remain is-warn">本期已满</span><span class="session__wait">候补 3 人</span></div></div><div class="session__badge">已满</div></div><div class="session  " id="session-SESSION-0123" data-id="SESSION-0123"><div class="session__radio"></div><div class="session__main"><div class="session__time">2027-01-23 周六 14:00-17:00</div><div class="session__venue">A 座 3F 创新厅</div><div class="session__meta"><span class="session__remain ">剩余 12 个名额</span><span class="session__wait">暂无候补</span></div></div></div></div><div class="section" id="intro-section"><div class="section__head"><span class="section__title">课程介绍</span></div><div class="intro"><p style="font-size:28rpx;color:#4E5D58;line-height:1.7;margin:0 0 16rpx">课程面向园区会员企业的客户运营、招商与空间服务团队，用一天时间把客户成功从理念拆到动作：先识别客户所处的生命周期，再设计续约与增购的沟通节奏，最后落到可追踪的健康分指标。</p><img src="data:image/png;base64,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" style="width:100%;height:auto;display:block;border-radius:12rpx;margin:16rpx 0" alt=""><p style="font-size:28rpx;color:#4E5D58;line-height:1.7;margin:16rpx 0">现场使用园区真实服务场景做分组演练，产出可以直接带回团队的客户分层表、续约面谈话术卡和 30 天行动清单。</p><img src="data:image/png;base64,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" style="width:100%;height:auto;display:block;border-radius:12rpx;margin:16rpx 0" alt=""><p style="font-size:26rpx;color:#8A9793;line-height:1.7;margin:16rpx 0 0">图为往期工作坊现场，均为虚构示意素材。</p></div></div><div class="section" id="outline-section"><div class="section__head"><span class="section__title">课程大纲</span><span class="section__sub">3 个模块 · 4 小时</span></div><div class="outline"><div class="outline__head" id="outline-OUT-1" data-id="OUT-1"><span class="outline__index">1</span><div class="outline__head-main"><span class="outline__title">客户成功的底层模型</span><span class="outline__sum">3 节 · 1 小时 30 分钟</span></div><span class="outline__chevron is-open">⌄</span></div><div class="outline__body"><div class="lesson"><span class="lesson__title">客户生命周期与关键触点</span><span class="lesson__dur">25 分钟</span></div><div class="lesson"><span class="lesson__title">按价值与风险做客户分层</span><span class="lesson__dur">35 分钟</span></div><div class="lesson"><span class="lesson__title">园区服务场景案例拆解</span><span class="lesson__dur">30 分钟</span></div></div></div><div class="outline"><div class="outline__head" id="outline-OUT-2" data-id="OUT-2"><span class="outline__index">2</span><div class="outline__head-main"><span class="outline__title">续约与增购的沟通设计</span><span class="outline__sum">2 节 · 1 小时 15 分钟</span></div><span class="outline__chevron ">⌄</span></div></div><div class="outline"><div class="outline__head" id="outline-OUT-3" data-id="OUT-3"><span class="outline__index">3</span><div class="outline__head-main"><span class="outline__title">从服务动作到经营指标</span><span class="outline__sum">2 节 · 1 小时 15 分钟</span></div><span class="outline__chevron ">⌄</span></div></div></div><div class="section" id="outcome-section"><div class="section__head"><span class="section__title">学习收获</span></div><div class="outcome"><span class="outcome__dot"></span><span class="outcome__text">带走一张适配本企业的客户分层表，明确高价值客户的差异化服务动作</span></div><div class="outcome"><span class="outcome__dot"></span><span class="outcome__text">掌握续约面谈的四段式结构，能在 30 分钟内完成一次续约沟通</span></div><div class="outcome"><span class="outcome__dot"></span><span class="outcome__text">能用健康分与预警线管理客户风险，而不是等到合同到期才补救</span></div><div class="outcome"><span class="outcome__dot"></span><span class="outcome__text">获得一份 30 天行动清单模板，把课堂产出转成团队可执行的周计划</span></div></div><div class="section" id="instructor-card"><div class="section__head"><span class="section__title">讲师</span></div><div class="instructor__top"><img class="instructor__avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAFGUlEQVR42u3dv2oUXRjA4XNJFoKF4F14DYoo/oGggmCTXrFRTG0RGxvFxkIhbZpgZbOVBkTwEkbOmoGY3Z2ZXWd33jPzFL/qSz41ycP7ntnZSfrx+1claXnJF0ECRAJEAkQCRAJEAkQCRAJEAkQSIBIgEiASIBIgEiASIBIgEiASIL4QEiASIBIgEiASIBIgEiASIBIgkgCRAJEAkQCRAJEAkQCRAJEAUa99OjmuXrx/N+/my+fVtcf3G8sfU398/tzI/7bT7yd/+/ZxeWf/HRAtgGiDsG5hwPycVaezo9UoVjU7mn8uIFBsvUGwbAqjMCiA9NguUTRh2foq1QeMZVAAAaN0KFvBERgJIP+5SkWDcbE+V6+t4giKBJAN63IFKkr571oEjoBIABnh1Oh7muwURzAkgIx0avQ2TfLVql3jOCvC1S1AJoRjEySDTI9AUwSQDivVmHCcR9K6cg04PaJMEUBGet7o41wy6PQIMkUAmTCONiSD46inCCDOHNHOJI03He66AW9wBGTiOFYhAQQQOBqQhMEx8JoFyETPHW3nEUAAWWjqOOoAAcRq1bJqAQKI1aqhr8eHgABitVrVwZungAAS881OEbrz7FH15fOBy7ymBwyrgISZIoCYHlHXrAhTxK0mpkfI9l8/GX6KuFnRlauoXd/fmwMZ8oqW292tV+GnyGBrljdMWa9KmSLecmu9UsMU2fma5aEN1quSevvhlcf+WK/UlAfHAaK2u3w9etT5Qy3vFfHwaucPtTwQ268/AEQdnhjvF+h4Y5S6PZHRr2BzQHdQ90s8AREggAgQQAABBBBAAAEEEEAAAQQQQAABBBAvFE7whUJA3GriVhNAABEgbnfXzn7POiAO6g7ogAACCCDOIXL+8Ngf5xDnD0CsWdYrQKxZ1itArFnWK0CsWdYrQKxZ1itATBHTAxBTxPQAxBQxPQCZ/BfBFS1XrgDxRipvjALEqmW1AsSqZbUCxKpltQIEEjgAgQQOQJxHnDsAgQQOQLSAZIzrVv43wQGIM4kzByCQwAGIc4nzBiCmiakBiGliagDiTVfe7ASIOkG5+vBudWXv9j9dundjrS5+fv5/ggFIkUjyzp9/gNdFsGn5z8p/JhyAhATRtGLV06NvFE1TpJ4kwAAyyMG8nhKbnA3Or1uXH9xqhZA/pm2t6nIVK/+dHdgB2frqNIYXCk0WQNyH5X4sQDwry2VhQMAABRAwQAHErSJucATE4dthHhDrlLULEOuUrF2TAGKd8h4TQJw1nE0AsVJZuQCxUlm5AIEDEkDggAQQ5w2N91yS4BAkIwUCBySAwAEJIHBAAkhv+YHz23MBcSnXJWBA4IAEEDhULJLkUC6H9oKBwAEJIFYrqxYgcKg8JMlqJatWgUD84HgRERCP5lHwRwolq5WsWgUBcTB3YAfE9FAhUyQ5mMuBvQAgDuaKeGBPpodMkeBATA9FnSLJ9JApEhiI6aHIUySZHjJFggLxuoeivy6SvGour64HBeIHQNHXrORwLof1gECsVyphzUoO53JYDwbEeqVS1qxkvZI1KxgQ33CVcjUrWa9kzQJEgJQBxDdaJa1ZgAiQKECsVyptzQJEgEQB4vUPlfZ6SHL+kHMIIAIkNhA3KKrEGxeTA7oc1AERIIAIEEAEyBiB+MaqxCtZgAgQQAQIIAIEEAkQCRAJEEAECCACBBABAogAAUSAuFlRblYERIAAIgEiTRmIhzbIQxtcydLIHvvzB5UzSwy+pxAMAAAAAElFTkSuQmCC" alt=""><div class="instructor__id"><span class="instructor__name">陈知远</span><span class="instructor__title">客户成功顾问 · 前企业服务公司客户运营负责人</span></div></div><div class="instructor__bio ">十二年 B2B 客户成功一线经验，带过 40 人客户运营团队，主导过续约率从 71% 提升到 88% 的体系改造。课程以园区企业的真实服务场景为样本，把客户分层、续约面谈和健康分指标拆成可以当场练习的动作。</div><div class="instructor__toggle" id="bio-toggle">展开</div><div class="company" id="instructor-company"><div class="company__head"><span class="company__name">云帆科技</span><span class="company__industry">企业服务</span></div><div class="company__caps"><span class="company__cap">客户成功体系</span><span class="company__cap">SaaS 运营</span><span class="company__cap">服务设计</span></div></div></div><div class="section" id="rating-section"><div class="section__head"><span class="section__title">学员评价</span><span class="section__sub">128 条评价</span></div><div class="rating"><div class="rating__score"><span class="rating__avg">4.7</span><span class="rating__max">/ 5</span></div><div class="rating__stars">★★★★★</div></div><div class="review"><div class="review__head"><span class="review__name">周**</span><span class="review__score">5.0 分</span></div><div class="review__text">课上的客户分层练习直接套用到了我们园区的续约沟通里，第二周就见效。</div></div><div class="review"><div class="review__head"><span class="review__name">匿名学员</span><span class="review__score">4.0 分</span></div><div class="review__text">案例拆解很扎实，如果能多留一点现场答疑时间会更好。</div><div class="review__reply"><span class="review__reply-label">学院回复</span><span class="review__reply-text">感谢建议，本期已把答疑延长到 20 分钟，课件也补充了答疑纪要。</span></div></div><div class="review"><div class="review__head"><span class="review__name">李**</span><span class="review__score">5.0 分</span></div><div class="review__text">讲师对 B2B 服务指标的解释很清晰，回去就把健康分表搭起来了。</div></div></div><div class="page__foot" id="page-foot">课程内容以现场为准 · 如需帮助请联系学院助教</div></div><div class="actionbar" id="action-bar"><div class="actionbar__hint">本期还有名额，开课前 24 小时可取消</div><button class="actionbar__btn is-enabled" id="action-btn">立即报名</button></div>
+<pre id="metrics" style="display:none"></pre>
+<script>
+window.__seMetrics = null;
+function measure() {
+  var foot = document.getElementById("page-foot");
+  var bar = document.getElementById("action-bar");
+  if (!foot || !bar) { return; }
+  var f = foot.getBoundingClientRect();
+  var b = bar.getBoundingClientRect();
+  var metrics = {
+    viewport: { width: window.innerWidth, height: window.innerHeight },
+    scrollY: window.scrollY,
+    docHeight: document.documentElement.scrollHeight,
+    footTop: Number(f.top.toFixed(2)),
+    footBottom: Number(f.bottom.toFixed(2)),
+    barTop: Number(b.top.toFixed(2)),
+    barBottom: Number(b.bottom.toFixed(2)),
+    gap: Number((b.top - f.bottom).toFixed(2)),
+    separated: (b.top - f.bottom) >= 0,
+    lastLineVisible: f.bottom <= window.innerHeight
+  };
+  window.__seMetrics = metrics;
+  var pre = document.getElementById("metrics");
+  pre.textContent = JSON.stringify(metrics);
+  try { if (window.parent && window.parent !== window) { window.parent.postMessage(JSON.stringify(metrics), "*"); } } catch (error) {}
+}
+function toBottom() { window.scrollTo(0, document.documentElement.scrollHeight); }
+window.addEventListener("load", function () {
+  toBottom();
+  setTimeout(function () { toBottom(); measure(); setTimeout(function () { toBottom(); measure(); }, 300); }, 250);
+});
+</script>
+</body>
+</html>

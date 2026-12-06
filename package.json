@@ -1,0 +1,26 @@
+{
+  "name": "clawhunt-2029-academy-course-detail",
+  "version": "1.0.0",
+  "private": true,
+  "description": "会员空间平台 · 小程序学院课程详情页与报名按钮 12 态",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run --reporter=verbose",
+    "checks": "node scripts/gen-checks.mjs",
+    "record": "node scripts/record.mjs",
+    "harness": "node scripts/harness/build-se.mjs",
+    "capture": "node scripts/capture.mjs",
+    "evidence": "node scripts/check-evidence.mjs",
+    "verify": "npm run record && npm run checks && npm run harness && npm run evidence"
+  },
+  "dependencies": {
+    "tdesign-miniprogram": "1.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "miniprogram-api-typings": "4.1.0",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  }
+}

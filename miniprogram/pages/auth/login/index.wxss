@@ -1,0 +1,78 @@
+.auth {
+  min-height: 100vh;
+  padding: 96rpx 48rpx 48rpx;
+  box-sizing: border-box;
+  background: #FFFFFF;
+}
+
+.auth__badge {
+  display: inline-block;
+  padding: 6rpx 18rpx;
+  border-radius: 999rpx;
+  background: #EAF2EF;
+  color: #0E4F4A;
+  font-size: 22rpx;
+}
+
+.auth__title {
+  margin-top: 32rpx;
+  font-size: 48rpx;
+  font-weight: 600;
+  color: #17211E;
+}
+
+.auth__desc {
+  margin-top: 20rpx;
+  font-size: 28rpx;
+  line-height: 1.7;
+  color: #4E5D58;
+}
+
+.auth__course {
+  margin-top: 48rpx;
+  padding: 28rpx;
+  border-radius: 20rpx;
+  background: #F5F7F5;
+}
+
+.auth__course-label {
+  display: block;
+  font-size: 22rpx;
+  color: #8A9793;
+}
+
+.auth__course-title {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #17211E;
+}
+
+.auth__primary {
+  margin-top: 56rpx;
+  width: 100%;
+  height: 92rpx;
+  border-radius: 16rpx;
+  background: #0E4F4A;
+  color: #FFFFFF;
+  font-size: 30rpx;
+  line-height: 92rpx;
+}
+
+.auth__later {
+  margin-top: 28rpx;
+  text-align: center;
+  font-size: 26rpx;
+  color: #8A9793;
+}
+
+.auth__note {
+  position: absolute;
+  left: 48rpx;
+  right: 48rpx;
+  bottom: 48rpx;
+  text-align: center;
+  font-size: 20rpx;
+  color: #A6B0AD;
+}

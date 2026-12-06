@@ -1,0 +1,14 @@
+[2029] iPhone SE 320×568 底部操作栏遮挡检查
+generated_at = 2026-12-06T03:05:35.695Z
+renderer = Chromium (ms-playwright) + WXML/WXSS harness
+html = docs/checks/ac4-se-render.html
+screenshot = docs/checks/ac4-iphone-se-320x568.png (320x568, 37014 bytes)
+viewport = 320x568
+scroll_y = 1819
+doc_height = 2387
+foot_bottom = 487.31
+bar_top = 500.3
+gap_px = 12.98
+separated = true
+last_line_visible = true
+result = PASS

@@ -1,0 +1,15 @@
+<view class="checkout">
+  <view class="checkout__title">{{title}}</view>
+  <view class="checkout__course">客户成功实战工作坊：从服务动作到续约结果</view>
+  <view class="checkout__row">
+    <text class="checkout__label">课期</text>
+    <text class="checkout__value">{{sessionText}}</text>
+  </view>
+  <view class="checkout__row">
+    <text class="checkout__label">报名人</text>
+    <text class="checkout__value">当前登录会员</text>
+  </view>
+  <view class="checkout__note">{{note}}</view>
+  <button class="checkout__submit" id="checkout-submit" bindtap="onSubmit">{{submitLabel}}</button>
+  <view class="checkout__mock">演示环境：提交不会写入真实订单</view>
+</view>

@@ -1,0 +1,12 @@
+<view class="auth">
+  <view class="auth__badge">会员学院</view>
+  <view class="auth__title">微信授权登录</view>
+  <view class="auth__desc">授权后可继续报名课程。我们仅获取头像与昵称，用于报名凭证与签到，不读取通讯录等其他信息。</view>
+  <view class="auth__course">
+    <text class="auth__course-label">正在报名</text>
+    <text class="auth__course-title">{{courseTitle}}</text>
+  </view>
+  <button class="auth__primary" id="auth-allow" bindtap="onAllow">允许并继续</button>
+  <view class="auth__later" id="auth-later" bindtap="onLater">暂不登录</view>
+  <view class="auth__note">登录即表示同意《会员服务条款》与《隐私说明》</view>
+</view>

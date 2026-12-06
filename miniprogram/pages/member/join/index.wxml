@@ -1,0 +1,12 @@
+<view class="member">
+  <view class="member__title">会员专享课程</view>
+  <view class="member__desc">该课程仅对会员企业开放。开通会员后，可由企业管理员分配学习名额。</view>
+  <view class="member__card">
+    <text class="member__card-title">会员权益</text>
+    <view class="member__item" wx:for="{{benefits}}" wx:key="*this">
+      <text class="member__dot"></text>
+      <text class="member__text">{{item}}</text>
+    </view>
+  </view>
+  <button class="member__join" id="member-join" bindtap="onJoin">了解会员权益</button>
+</view>

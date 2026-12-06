@@ -1,0 +1,9 @@
+{
+  "desc": "学院课程详情页",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "pages/academy/course/detail/index"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[2029] 12 种 signup_state 的文案、可点状态与目标页
+generated_at = 2026-12-06T03:05:24.827Z
+
+[ACTION] state=can_signup | label=立即报名 | enabled=true | kind=checkout | target=/pages/academy/course/checkout/index?course_id=COURSE-3107&session_id=SESSION-0109&mode=signup
+[ACTION] state=need_auth | label=登录后报名 | enabled=true | kind=auth | target=/pages/auth/login/index?redirect=%2Fpages%2Facademy%2Fcourse%2Fdetail%2Findex%3Fcourse_id%3DCOURSE-3107%26session_id%3DSESSION-0109
+[ACTION] state=need_member | label=会员专享 | enabled=true | kind=member_join | target=/pages/member/join/index?from=course&course_id=COURSE-3107
+[ACTION] state=no_entitlement | label=本期权益已用完 | enabled=false | kind=none | target=-
+[ACTION] state=application | label=申请加入训练营 | enabled=true | kind=training_apply | target=/pages/academy/training/apply/index?course_id=COURSE-3107
+[ACTION] state=waitlist_available | label=加入候补 | enabled=true | kind=waitlist | target=/pages/academy/course/checkout/index?course_id=COURSE-3107&session_id=SESSION-0109&mode=waitlist
+[ACTION] state=sold_out | label=名额已满 | enabled=false | kind=none | target=-
+[ACTION] state=waitlist_full | label=候补已满 | enabled=false | kind=none | target=-
+[ACTION] state=not_started | label=报名未开始 | enabled=false | kind=none | target=-
+[ACTION] state=ended | label=报名已结束 | enabled=false | kind=none | target=-
+[ACTION] state=pending_review | label=报名审核中 | enabled=false | kind=none | target=-
+[ACTION] state=enrolled | label=已报名 | enabled=true | kind=enrollment | target=/pages/academy/enrollment/detail/index?course_id=COURSE-3107&session_id=SESSION-0109

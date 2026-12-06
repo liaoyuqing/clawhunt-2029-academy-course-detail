@@ -1,0 +1,9 @@
+<view class="apply">
+  <view class="apply__title">申请加入训练营</view>
+  <view class="apply__desc">训练营按企业分组，审核通过后由助教联系确认席位与课前作业。</view>
+  <view class="apply__field"><text class="apply__label">姓名</text><text class="apply__value">当前登录会员</text></view>
+  <view class="apply__field"><text class="apply__label">企业</text><text class="apply__value">会员企业（已认证）</text></view>
+  <view class="apply__field"><text class="apply__label">参与目标</text><text class="apply__value">带团队完成一次客户分层与续约复盘</text></view>
+  <button class="apply__submit" id="apply-submit" bindtap="onSubmit">提交申请</button>
+  <view class="apply__tip" wx:if="{{submitted}}">已提交，预计 1 个工作日内反馈审核结果。</view>
+</view>

@@ -1,0 +1,133 @@
+<view class="page" wx:if="{{!loading}}">
+  <view class="hero">
+    <image class="hero__cover" src="{{course.cover}}" mode="aspectFill" />
+    <view class="hero__shade"></view>
+    <view class="hero__body">
+      <view class="hero__cat">{{course.category}}</view>
+      <view class="hero__title" id="course-title">{{course.title}}</view>
+      <view class="hero__tags">
+        <t-tag wx:for="{{course.benefitTags}}" wx:key="*this" theme="primary" variant="light" size="small">{{item}}</t-tag>
+      </view>
+    </view>
+  </view>
+
+  <view class="section" id="session-section">
+    <view class="section__head">
+      <text class="section__title">选择课期</text>
+      <text class="section__sub">共 {{sessions.length}} 个未结束课期</text>
+    </view>
+    <view class="session {{item.selected ? 'is-selected' : ''}} {{item.full ? 'is-full' : ''}}"
+      wx:for="{{sessions}}"
+      wx:key="id"
+      id="session-{{item.id}}"
+      data-id="{{item.id}}"
+      bindtap="onSessionTap">
+      <view class="session__radio">
+        <view class="session__dot" wx:if="{{item.selected}}"></view>
+      </view>
+      <view class="session__main">
+        <view class="session__time">{{item.windowText}}</view>
+        <view class="session__venue">{{item.venue}}</view>
+        <view class="session__meta">
+          <text class="session__remain {{item.full ? 'is-warn' : ''}}">{{item.remainingText}}</text>
+          <text class="session__wait">{{item.waitlistText}}</text>
+        </view>
+      </view>
+      <view class="session__badge" wx:if="{{item.full}}">已满</view>
+    </view>
+  </view>
+
+  <view class="section" id="intro-section">
+    <view class="section__head"><text class="section__title">课程介绍</text></view>
+    <rich-text class="intro" nodes="{{introNodes}}"></rich-text>
+  </view>
+
+  <view class="section" id="outline-section">
+    <view class="section__head">
+      <text class="section__title">课程大纲</text>
+      <text class="section__sub">{{outline.length}} 个模块 · {{totalDurationText}}</text>
+    </view>
+    <view class="outline" wx:for="{{outline}}" wx:key="id">
+      <view class="outline__head" id="outline-{{item.id}}" data-id="{{item.id}}" bindtap="onToggleOutline">
+        <text class="outline__index">{{index + 1}}</text>
+        <view class="outline__head-main">
+          <text class="outline__title">{{item.title}}</text>
+          <text class="outline__sum">{{item.lessonCountText}} · {{item.totalText}}</text>
+        </view>
+        <text class="outline__chevron {{item.expanded ? 'is-open' : ''}}">⌄</text>
+      </view>
+      <view class="outline__body" wx:if="{{item.expanded}}">
+        <view class="lesson" wx:for="{{item.lessons}}" wx:for-item="lesson" wx:key="id">
+          <text class="lesson__title">{{lesson.title}}</text>
+          <text class="lesson__dur">{{lesson.durationText}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section" id="outcome-section">
+    <view class="section__head"><text class="section__title">学习收获</text></view>
+    <view class="outcome" wx:for="{{outcomes}}" wx:key="*this">
+      <text class="outcome__dot"></text>
+      <text class="outcome__text">{{item}}</text>
+    </view>
+  </view>
+
+  <view class="section" id="instructor-card">
+    <view class="section__head"><text class="section__title">讲师</text></view>
+    <view class="instructor__top">
+      <image class="instructor__avatar" src="{{instructor.avatar}}" mode="aspectFill" />
+      <view class="instructor__id">
+        <text class="instructor__name">{{instructor.name}}</text>
+        <text class="instructor__title">{{instructor.title}}</text>
+      </view>
+    </view>
+    <view class="instructor__bio {{instructor.bioExpanded ? 'is-open' : ''}}">{{instructor.bio}}</view>
+    <view class="instructor__toggle" id="bio-toggle" bindtap="onToggleBio">{{instructor.bioExpanded ? '收起' : '展开'}}</view>
+    <view class="company" wx:if="{{instructor.hasCompany}}" id="instructor-company">
+      <view class="company__head">
+        <text class="company__name">{{instructor.company.shortName}}</text>
+        <text class="company__industry">{{instructor.company.industry}}</text>
+      </view>
+      <view class="company__caps">
+        <text class="company__cap" wx:for="{{instructor.company.capabilities}}" wx:key="*this">{{item}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="section" id="rating-section">
+    <view class="section__head">
+      <text class="section__title">学员评价</text>
+      <text class="section__sub">{{rating.countText}}</text>
+    </view>
+    <view class="rating">
+      <view class="rating__score">
+        <text class="rating__avg">{{rating.averageText}}</text>
+        <text class="rating__max">/ 5</text>
+      </view>
+      <view class="rating__stars">{{rating.starsText}}</view>
+    </view>
+    <view class="review" wx:for="{{rating.items}}" wx:key="id">
+      <view class="review__head">
+        <text class="review__name">{{item.displayName}}</text>
+        <text class="review__score">{{item.scoreText}}</text>
+      </view>
+      <view class="review__text">{{item.content}}</view>
+      <view class="review__reply" wx:if="{{item.reply}}">
+        <text class="review__reply-label">学院回复</text>
+        <text class="review__reply-text">{{item.reply}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="page__foot" id="page-foot">课程内容以现场为准 · 如需帮助请联系学院助教</view>
+</view>
+
+<view class="actionbar" id="action-bar">
+  <view class="actionbar__hint">{{signup.hint}}</view>
+  <button
+    class="actionbar__btn {{signup.enabled ? 'is-enabled' : 'is-disabled'}}"
+    id="action-btn"
+    disabled="{{!signup.enabled}}"
+    bindtap="onActionTap">{{signup.label}}</button>
+</view>

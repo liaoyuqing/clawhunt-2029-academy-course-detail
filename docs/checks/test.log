@@ -1,0 +1,55 @@
+$ node node_modules/vitest/vitest.mjs run --reporter=verbose
+started_at = 2026-12-06T03:05:12.037Z
+duration_ms = 10837
+exit_code = 0
+
+ RUN  v3.2.7 E:/AI接单/Clawhunt/delivery/work/2029/repo
+
+ ✓ tests/mock.spec.ts > mock course detail > 每次调用返回独立的可变对象 4ms
+ ✓ tests/mock.spec.ts > mock course detail > 课期数据覆盖有票、满员与候补三种展示 2ms
+ ✓ tests/mock.spec.ts > mock course detail > 15 位手机号、真实企业名与敏感字段不进入 mock 1ms
+ ✓ tests/mock.spec.ts > mock course detail > no-company 讲师变体不带企业字段 0ms
+ ✓ tests/mock.spec.ts > mock course detail > 课程封面与讲师头像使用包内资源 1ms
+ ✓ tests/template.spec.ts > detail template > 企业区块由 hasCompany 控制，没有能力卡时不渲染 3ms
+ ✓ tests/template.spec.ts > detail template > 底部按钮文案来自 signup.label，disabled 来自 !signup.enabled 1ms
+ ✓ tests/template.spec.ts > detail template > 12 种状态的文案都来自同一张状态表 3ms
+ ✓ tests/template.spec.ts > detail template > 页面为固定底栏预留了底部内边距 1ms
+ ✓ tests/template.spec.ts > detail template > 富文本图片宽度自适应，不固定像素宽度 1ms
+ ✓ tests/format.spec.ts > format > 把分钟格式化为中文时长 3ms
+ ✓ tests/format.spec.ts > format > 课期显示日期、中文星期与起止时间 4ms
+ ✓ tests/format.spec.ts > format > 剩余名额与候补人数在 0 时切换到满态文案 1ms
+ ✓ tests/format.spec.ts > format > 评分显示一位小数并被限制在 0 到 5 1ms
+ ✓ tests/signup.spec.ts > signup state table > 恰好覆盖 12 种 signup_state 6ms
+ ✓ tests/signup.spec.ts > signup state table > 需求点名的四种文案与两个跳转态与文案一致 3ms
+ ✓ tests/signup.spec.ts > signup state table > 所有状态都有唯一文案与非空提示 6ms
+ ✓ tests/signup.spec.ts > signup state table > 6 个可点态都有动作，6 个不可点态都没有动作 4ms
+ ✓ tests/signup.spec.ts > signup state table > 按钮态与需求场景对应 1ms
+ ✓ tests/signup.spec.ts > signup state table > 非法状态不会被误判为可报名 2ms
+ ✓ tests/share.spec.ts > share message > 分享标题包含课程标题与类别，封面使用课程封面 9ms
+ ✓ tests/share.spec.ts > share message > 分享路径可带自定义详情页入口 1ms
+ ✓ tests/course-view.spec.ts > course detail view model > 默认选中第一个还有名额的课期 10ms
+ ✓ tests/course-view.spec.ts > course detail view model > 候补态下所有课期已满，仍可选中第一个课期 1ms
+ ✓ tests/course-view.spec.ts > course detail view model > 大纲默认展开第一个模块，其余折叠，时长逐节显示 1ms
+ ✓ tests/course-view.spec.ts > course detail view model > 展开与收起只影响目标模块 1ms
+ ✓ tests/course-view.spec.ts > course detail view model > 切换课期后只有一张卡片选中 1ms
+ ✓ tests/course-view.spec.ts > course detail view model > 讲师有企业能力卡时展示简称、行业与标签 2ms
+ ✓ tests/course-view.spec.ts > course detail view model > 没有企业能力卡时 hasCompany=false 且 company=null 1ms
+ ✓ tests/course-view.spec.ts > course detail view model > 简介默认收起，可展开再收起 1ms
+ ✓ tests/course-view.spec.ts > course detail view model > 匿名评价显示匿名学员，学院回复保留在评价下方 1ms
+ ✓ tests/course-view.spec.ts > course detail view model > 富文本图片全部带自适应宽度样式 1ms
+ ✓ tests/course-view.spec.ts > course detail view model > 12 种状态都能生成完整视图 5ms
+ ✓ tests/navigation.spec.ts > signup action navigation > can_signup 跳到报名确认页并带课期 3ms
+ ✓ tests/navigation.spec.ts > signup action navigation > waitlist_available 跳同一个确认页但 mode=waitlist 1ms
+ ✓ tests/navigation.spec.ts > signup action navigation > need_auth 跳授权登录页，redirect 指回当前课程与课期 0ms
+ ✓ tests/navigation.spec.ts > signup action navigation > application 跳训练营申请页 0ms
+ ✓ tests/navigation.spec.ts > signup action navigation > need_member 与 enrolled 各有目标页 0ms
+ ✓ tests/navigation.spec.ts > signup action navigation > none 不产生 URL 0ms
+ ✓ tests/navigation.spec.ts > signup action navigation > 12 种状态里只有 6 个可点态会产生跳转 4ms
+ ✓ tests/navigation.spec.ts > signup action navigation > 不可点态调用 dispatch 不会触发 navigate 3ms
+ ✓ tests/navigation.spec.ts > signup action navigation > 可点态调用 dispatch 恰好跳转一次 4ms
+
+ Test Files  7 passed (7)
+      Tests  42 passed (42)
+   Start at  11:05:13
+   Duration  7.49s (transform 784ms, setup 0ms, collect 1.38s, tests 123ms, environment 2ms, prepare 1.82s)
+

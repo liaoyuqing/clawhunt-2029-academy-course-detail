@@ -1,0 +1,84 @@
+[2029] 学院课程详情页 · 验收状态台账
+generated_at = 2026-12-06T03:05:24.825Z
+node         = v26.13.1
+signup_states = 12
+checks.total = 72
+checks.passed = 72
+checks.failed = 0
+AC1.rows = 60
+AC2.rows = 4
+AC3.rows = 4
+AC4.rows = 4
+
+[AC1] state=can_signup | check=button_label | expected=立即报名 | actual=立即报名 | pass=true | evidence=docs/checks/states/01-can_signup.png
+[AC1] state=can_signup | check=button_enabled | expected=true | actual=true | pass=true | evidence=docs/checks/states/01-can_signup.png
+[AC1] state=can_signup | check=button_disabled_attr | expected=false | actual=false | pass=true | evidence=docs/checks/states/01-can_signup.png
+[AC1] state=can_signup | check=button_class | expected=is-enabled | actual=is-enabled | pass=true | evidence=docs/checks/states/01-can_signup.png
+[AC1] state=can_signup | check=hint_text | expected=本期还有名额，开课前 24 小时可取消 | actual=本期还有名额，开课前 24 小时可取消 | pass=true | evidence=docs/checks/states/01-can_signup.png
+[AC1] state=need_auth | check=button_label | expected=登录后报名 | actual=登录后报名 | pass=true | evidence=docs/checks/states/02-need_auth.png
+[AC1] state=need_auth | check=button_enabled | expected=true | actual=true | pass=true | evidence=docs/checks/states/02-need_auth.png
+[AC1] state=need_auth | check=button_disabled_attr | expected=false | actual=false | pass=true | evidence=docs/checks/states/02-need_auth.png
+[AC1] state=need_auth | check=button_class | expected=is-enabled | actual=is-enabled | pass=true | evidence=docs/checks/states/02-need_auth.png
+[AC1] state=need_auth | check=hint_text | expected=微信授权后即可继续报名 | actual=微信授权后即可继续报名 | pass=true | evidence=docs/checks/states/02-need_auth.png
+[AC1] state=need_member | check=button_label | expected=会员专享 | actual=会员专享 | pass=true | evidence=docs/checks/states/03-need_member.png
+[AC1] state=need_member | check=button_enabled | expected=true | actual=true | pass=true | evidence=docs/checks/states/03-need_member.png
+[AC1] state=need_member | check=button_disabled_attr | expected=false | actual=false | pass=true | evidence=docs/checks/states/03-need_member.png
+[AC1] state=need_member | check=button_class | expected=is-enabled | actual=is-enabled | pass=true | evidence=docs/checks/states/03-need_member.png
+[AC1] state=need_member | check=hint_text | expected=该课程仅对会员开放 | actual=该课程仅对会员开放 | pass=true | evidence=docs/checks/states/03-need_member.png
+[AC1] state=no_entitlement | check=button_label | expected=本期权益已用完 | actual=本期权益已用完 | pass=true | evidence=docs/checks/states/04-no_entitlement.png
+[AC1] state=no_entitlement | check=button_enabled | expected=false | actual=false | pass=true | evidence=docs/checks/states/04-no_entitlement.png
+[AC1] state=no_entitlement | check=button_disabled_attr | expected=true | actual=true | pass=true | evidence=docs/checks/states/04-no_entitlement.png
+[AC1] state=no_entitlement | check=button_class | expected=is-disabled | actual=is-disabled | pass=true | evidence=docs/checks/states/04-no_entitlement.png
+[AC1] state=no_entitlement | check=hint_text | expected=本期权益次数已用完，下期开课优先通知 | actual=本期权益次数已用完，下期开课优先通知 | pass=true | evidence=docs/checks/states/04-no_entitlement.png
+[AC1] state=application | check=button_label | expected=申请加入训练营 | actual=申请加入训练营 | pass=true | evidence=docs/checks/states/05-application.png
+[AC1] state=application | check=button_enabled | expected=true | actual=true | pass=true | evidence=docs/checks/states/05-application.png
+[AC1] state=application | check=button_disabled_attr | expected=false | actual=false | pass=true | evidence=docs/checks/states/05-application.png
+[AC1] state=application | check=button_class | expected=is-enabled | actual=is-enabled | pass=true | evidence=docs/checks/states/05-application.png
+[AC1] state=application | check=hint_text | expected=训练营需学院审核，提交后 1 个工作日内反馈 | actual=训练营需学院审核，提交后 1 个工作日内反馈 | pass=true | evidence=docs/checks/states/05-application.png
+[AC1] state=waitlist_available | check=button_label | expected=加入候补 | actual=加入候补 | pass=true | evidence=docs/checks/states/06-waitlist_available.png
+[AC1] state=waitlist_available | check=button_enabled | expected=true | actual=true | pass=true | evidence=docs/checks/states/06-waitlist_available.png
+[AC1] state=waitlist_available | check=button_disabled_attr | expected=false | actual=false | pass=true | evidence=docs/checks/states/06-waitlist_available.png
+[AC1] state=waitlist_available | check=button_class | expected=is-enabled | actual=is-enabled | pass=true | evidence=docs/checks/states/06-waitlist_available.png
+[AC1] state=waitlist_available | check=hint_text | expected=本期已满，候补成功后按顺序递补 | actual=本期已满，候补成功后按顺序递补 | pass=true | evidence=docs/checks/states/06-waitlist_available.png
+[AC1] state=sold_out | check=button_label | expected=名额已满 | actual=名额已满 | pass=true | evidence=docs/checks/states/07-sold_out.png
+[AC1] state=sold_out | check=button_enabled | expected=false | actual=false | pass=true | evidence=docs/checks/states/07-sold_out.png
+[AC1] state=sold_out | check=button_disabled_attr | expected=true | actual=true | pass=true | evidence=docs/checks/states/07-sold_out.png
+[AC1] state=sold_out | check=button_class | expected=is-disabled | actual=is-disabled | pass=true | evidence=docs/checks/states/07-sold_out.png
+[AC1] state=sold_out | check=hint_text | expected=本期名额已满且未开放候补 | actual=本期名额已满且未开放候补 | pass=true | evidence=docs/checks/states/07-sold_out.png
+[AC1] state=waitlist_full | check=button_label | expected=候补已满 | actual=候补已满 | pass=true | evidence=docs/checks/states/08-waitlist_full.png
+[AC1] state=waitlist_full | check=button_enabled | expected=false | actual=false | pass=true | evidence=docs/checks/states/08-waitlist_full.png
+[AC1] state=waitlist_full | check=button_disabled_attr | expected=true | actual=true | pass=true | evidence=docs/checks/states/08-waitlist_full.png
+[AC1] state=waitlist_full | check=button_class | expected=is-disabled | actual=is-disabled | pass=true | evidence=docs/checks/states/08-waitlist_full.png
+[AC1] state=waitlist_full | check=hint_text | expected=候补人数已达上限，请关注下期课期 | actual=候补人数已达上限，请关注下期课期 | pass=true | evidence=docs/checks/states/08-waitlist_full.png
+[AC1] state=not_started | check=button_label | expected=报名未开始 | actual=报名未开始 | pass=true | evidence=docs/checks/states/09-not_started.png
+[AC1] state=not_started | check=button_enabled | expected=false | actual=false | pass=true | evidence=docs/checks/states/09-not_started.png
+[AC1] state=not_started | check=button_disabled_attr | expected=true | actual=true | pass=true | evidence=docs/checks/states/09-not_started.png
+[AC1] state=not_started | check=button_class | expected=is-disabled | actual=is-disabled | pass=true | evidence=docs/checks/states/09-not_started.png
+[AC1] state=not_started | check=hint_text | expected=2027-01-05 10:00 开放报名 | actual=2027-01-05 10:00 开放报名 | pass=true | evidence=docs/checks/states/09-not_started.png
+[AC1] state=ended | check=button_label | expected=报名已结束 | actual=报名已结束 | pass=true | evidence=docs/checks/states/10-ended.png
+[AC1] state=ended | check=button_enabled | expected=false | actual=false | pass=true | evidence=docs/checks/states/10-ended.png
+[AC1] state=ended | check=button_disabled_attr | expected=true | actual=true | pass=true | evidence=docs/checks/states/10-ended.png
+[AC1] state=ended | check=button_class | expected=is-disabled | actual=is-disabled | pass=true | evidence=docs/checks/states/10-ended.png
+[AC1] state=ended | check=hint_text | expected=报名已于 2027-01-08 18:00 截止 | actual=报名已于 2027-01-08 18:00 截止 | pass=true | evidence=docs/checks/states/10-ended.png
+[AC1] state=pending_review | check=button_label | expected=报名审核中 | actual=报名审核中 | pass=true | evidence=docs/checks/states/11-pending_review.png
+[AC1] state=pending_review | check=button_enabled | expected=false | actual=false | pass=true | evidence=docs/checks/states/11-pending_review.png
+[AC1] state=pending_review | check=button_disabled_attr | expected=true | actual=true | pass=true | evidence=docs/checks/states/11-pending_review.png
+[AC1] state=pending_review | check=button_class | expected=is-disabled | actual=is-disabled | pass=true | evidence=docs/checks/states/11-pending_review.png
+[AC1] state=pending_review | check=hint_text | expected=材料已提交，预计 1 个工作日内完成审核 | actual=材料已提交，预计 1 个工作日内完成审核 | pass=true | evidence=docs/checks/states/11-pending_review.png
+[AC1] state=enrolled | check=button_label | expected=已报名 | actual=已报名 | pass=true | evidence=docs/checks/states/12-enrolled.png
+[AC1] state=enrolled | check=button_enabled | expected=true | actual=true | pass=true | evidence=docs/checks/states/12-enrolled.png
+[AC1] state=enrolled | check=button_disabled_attr | expected=false | actual=false | pass=true | evidence=docs/checks/states/12-enrolled.png
+[AC1] state=enrolled | check=button_class | expected=is-enabled | actual=is-enabled | pass=true | evidence=docs/checks/states/12-enrolled.png
+[AC1] state=enrolled | check=hint_text | expected=已锁定席位，可在「我的课程」查看 | actual=已锁定席位，可在「我的课程」查看 | pass=true | evidence=docs/checks/states/12-enrolled.png
+[AC2] state=need_auth | check=navigate_count | expected=1 | actual=1 | pass=true | evidence=docs/checks/ac2-need-auth-login.png
+[AC2] state=need_auth | check=navigate_target | expected=/pages/auth/login/index?redirect= | actual=/pages/auth/login/index?redirect= | pass=true | evidence=docs/checks/ac2-need-auth-login.png
+[AC2] state=need_auth | check=redirect_decode | expected=/pages/academy/course/detail/index?course_id=COURSE-3107&session_id=SESSION-0109 | actual=/pages/academy/course/detail/index?course_id=COURSE-3107&session_id=SESSION-0109 | pass=true | evidence=docs/checks/ac2-need-auth-login.png
+[AC2] state=need_auth | check=page_route | expected=pages/auth/login/index | actual=pages/auth/login/index | pass=true | evidence=docs/checks/ac2-navigation.log
+[AC3] state=can_signup/no-company | check=has_company | expected=false | actual=false | pass=true | evidence=docs/checks/ac3-instructor-no-company.png
+[AC3] state=can_signup/no-company | check=company_object | expected=null | actual=null | pass=true | evidence=docs/checks/ac3-instructor-no-company.png
+[AC3] state=can_signup/with-company | check=has_company | expected=true | actual=true | pass=true | evidence=docs/checks/ac3-instructor-with-company.png
+[AC3] state=can_signup/with-company | check=company_short_name | expected=云帆科技 | actual=云帆科技 | pass=true | evidence=docs/checks/ac3-instructor-with-company.png
+[AC4] state=can_signup | check=viewport | expected=320x568 | actual=320x568 | pass=true | evidence=docs/checks/ac4-iphone-se-320x568.png
+[AC4] state=can_signup | check=last_line_above_bar | expected=true | actual=true | pass=true | evidence=docs/checks/ac4-se-layout.log
+[AC4] state=can_signup | check=gap_non_negative | expected=true | actual=true | pass=true | evidence=docs/checks/ac4-se-layout.log (gap=12.98px)
+[AC4] state=can_signup | check=foot_bottom_vs_viewport | expected=true | actual=true | pass=true | evidence=docs/checks/ac4-se-layout.log
